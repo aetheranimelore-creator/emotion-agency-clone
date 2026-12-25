@@ -1,0 +1,15 @@
+{
+  "name": "emotion-agency-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full runtime mirror of https://emotion-agency.com/ (Nuxt 3 build, WebGL scenes, 24 pages) with a zero-dependency local server",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "serve": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
