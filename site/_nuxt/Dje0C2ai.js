@@ -1,0 +1,1 @@
+import{z as o,k as t,l as s,a6 as c}from"./Co_V0OD2.js";const r={};function n(e,a){return t(),s("blockquote",null,[c(e.$slots,"default")])}const _=Object.assign(o(r,[["render",n]]),{__name:"ProseBlockquote"});export{_ as default};

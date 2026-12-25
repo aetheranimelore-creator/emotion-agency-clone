@@ -1,0 +1,1 @@
+import{_ as t}from"./BaQx32j0.js";import{d as n,J as e,k as _}from"./Co_V0OD2.js";import"./T5QD_Mw2.js";const u=n({__name:"[...slug]",setup(r){return(c,p)=>{const o=t;return _(),e(o)}}});export{u as default};

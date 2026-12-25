@@ -1,0 +1,1 @@
+import{z as o,k as s,l as r,a6 as n}from"./Co_V0OD2.js";const t={};function a(e,c){return s(),r("code",null,[n(e.$slots,"default")])}const _=Object.assign(o(t,[["render",a]]),{__name:"ProseCode"});export{_ as default};
